@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Models (optional if large)
+model/*.h5
+model/*.keras
+
+# Dataset (IMPORTANT)
+dataset/
+data/
+*.jpg
+*.png
+*.jpeg
+
+# Outputs
+static/uploads/
+static/outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
